@@ -26,7 +26,7 @@ To make it easier to follow the [elementary Code-Style guidelines](https://eleme
 
 ## GTK Inspector
 
-The GTK [Inspector](https://wiki.gnome.org/Projects/GTK+/Inspector) is similar to a web browser's inspector, but for GTK apps. Using the Inspector can greatly speed up development, and allows you view and to test out changing properties without recompiling an app. You can also test out temporary in-app CSS.
+The GTK [Inspector](https://developer.gnome.org/documentation/tools/inspector.html) is similar to a web browser's inspector, but for GTK apps. Using the Inspector can greatly speed up development, and allows you view and to test out changing properties without recompiling an app. You can also test out temporary in-app CSS.
 
 First, make sure you have `elementary-sdk` installed. Then enable the Inspector keybinding:
 
