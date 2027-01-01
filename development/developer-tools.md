@@ -22,7 +22,7 @@ This installs the dependencies for the currently-released version, so it may mis
 
 ## Vala Linting
 
-To make it easier to follow the [elementary Code-Style guidelines](https://docs.elementary.io/develop/writing-apps/code-style) you can use [vala-lint](https://github.com/elementary/vala-lint).
+To make it easier to follow the [elementary Code-Style guidelines](https://docs.elementary.io/develop/writing-apps/code-style) you can use [vala-lint](https://github.com/vala-lang/vala-lint).
 
 ## GTK Inspector
 
